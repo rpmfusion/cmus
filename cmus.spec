@@ -6,7 +6,7 @@
 %global surl https://github.com/cmus/cmus
 
 Name:           cmus
-Version:        2.13.0
+Version:        2.13.1
 Release:        1%{!?tag:.%{date}git%{shortcommit0}}%{?dist}
 Summary:        Ncurses-Based Music Player
 License:        GPLv2+
@@ -100,6 +100,9 @@ chmod -x examples/*
 
 
 %changelog
+* Sun Dec 27 2026 Leigh Scott <leigh123linux@gmail.com> - 2.13.1-1
+- Update to 2.13.1
+
 * Thu Oct 29 2026 Leigh Scott <leigh123linux@gmail.com> - 2.13.0-1
 - Update to 2.13.0
 
